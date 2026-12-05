@@ -1,3 +1,5 @@
+**This repository has moved.** Since the version 21.1 of Scheme+ (2026-12-05), SRFI-110-for-Racket is the collection `SRFI-110` of the package [Scheme-PLUS-for-Racket](https://github.com/damien-mattei/Scheme-PLUS-for-Racket) , in its directory [`SRFI-110/`](https://github.com/damien-mattei/Scheme-PLUS-for-Racket/tree/main/SRFI-110) , with the history of this repository. Install it with `raco pkg install Scheme-PLUS-for-Racket` : the programs do not change (same collection , same module names). This repository is no more updated.
+
 # SRFI-110 Sweet Expressions for Racket Scheme
 
 **Scheme Request For Implementations 110 "Sweet Expressions"** 
